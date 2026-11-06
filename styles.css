@@ -117,7 +117,7 @@ a {
 }
 
 .hero-title {
-    font-size: clamp(3rem, 6vw, 5.8rem);
+    font-size: clamp(2rem, 5vw, 5.8rem);
     line-height: .98;
     letter-spacing: -.055em;
     font-weight: 600;
@@ -133,7 +133,8 @@ a {
     max-width: 690px;
     color: var(--muted);
     font-size: 1.12rem;
-    line-height: 1.85
+    line-height: 1.85;
+    text-align: justify;
 }
 
 .hero-actions {
