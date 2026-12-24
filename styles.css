@@ -68,7 +68,7 @@ a {
 }
 
 .portfolio-nav .nav-link {
-    color: #4b5565;
+    color: #000000;
     font-size: .92rem;
     font-weight: 600
 }
@@ -123,6 +123,7 @@ a {
     font-weight: 600;
     margin: 22px 0;
     font-family: arial;
+    color:#000000;
 }
 
 .hero-title span {
@@ -150,7 +151,8 @@ a {
     display: inline-flex;
     gap: 8px;
     align-items: center;
-    color: inherit
+    color: black;
+    font-size: 18px;
 }
 
 .hero-meta .meta-item i {
